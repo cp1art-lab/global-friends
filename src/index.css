@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Space Grotesk", sans-serif;
+
+  --color-primary: #ff00ff;
+  --color-secondary: #00f0ff;
+  --color-accent: #fdfd00;
+  --color-cyber-bg: #ffffff;
+
+  --shadow-neo: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+  --shadow-neo-pink: 4px 4px 0px 0px #ff00ff;
+  --shadow-neo-blue: 4px 4px 0px 0px #00f0ff;
+  --shadow-neo-yellow: 6px 6px 0px 0px #fdfd00;
+}
+
+@utility neo-border {
+  border: 3px solid #000;
+}
+
+@utility pop-button {
+  @apply neo-border shadow-neo transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+}
+
+@utility pop-card {
+  @apply neo-border bg-white p-5 shadow-neo;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black font-body overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 10% 20%, rgba(255, 0, 255, 0.05) 0%, transparent 20%),
+      radial-gradient(circle at 90% 80%, rgba(0, 240, 255, 0.05) 0%, transparent 20%),
+      linear-gradient(45deg, transparent 48%, rgba(0, 0, 0, 0.03) 50%, transparent 52%);
+    background-size: 100% 100%, 100% 100%, 40px 40px;
+  }
+}
+
+/* Custom Slider Styles */
+input[type="range"] {
+  -webkit-appearance: none;
+  @apply w-full h-3 bg-white neo-border outline-none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  @apply w-6 h-6 bg-accent neo-border cursor-pointer shadow-[2px_2px_0px_#ff00ff];
+}
+

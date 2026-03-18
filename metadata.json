@@ -1,0 +1,8 @@
+{
+  "name": "Global Friends_3",
+  "description": "A cyber-pop language learning platform where students connect via a 3D globe, share profiles, and practice languages through video and chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
